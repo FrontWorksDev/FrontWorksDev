@@ -28,21 +28,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                50 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.08 % 
-🌆 Daytime                269 commits         ██████████████░░░░░░░░░░░   54.23 % 
-🌃 Evening                153 commits         ████████░░░░░░░░░░░░░░░░░   30.85 % 
-🌙 Night                  24 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.84 % 
+🌞 Morning                47 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.98 % 
+🌆 Daytime                258 commits         ██████████████░░░░░░░░░░░   54.78 % 
+🌃 Evening                144 commits         ████████░░░░░░░░░░░░░░░░░   30.57 % 
+🌙 Night                  22 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.67 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   57 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.49 % 
-Tuesday                  38 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.66 % 
-Wednesday                29 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.85 % 
-Thursday                 20 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.03 % 
-Friday                   38 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.66 % 
-Saturday                 76 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.32 % 
-Sunday                   238 commits         ████████████░░░░░░░░░░░░░   47.98 % 
+Monday                   52 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.04 % 
+Tuesday                  36 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.64 % 
+Wednesday                25 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   05.31 % 
+Thursday                 15 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   03.18 % 
+Friday                   37 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.86 % 
+Saturday                 75 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.92 % 
+Sunday                   231 commits         ████████████░░░░░░░░░░░░░   49.04 % 
 ```
 
 
@@ -52,43 +52,42 @@ Sunday                   238 commits         ███████████�
 🕑︎ Time Zone: Asia/Tokyo
 
 💬 Programming Languages: 
-Markdown                 4 hrs 38 mins       ██████████░░░░░░░░░░░░░░░   39.13 % 
-Go                       3 hrs 7 mins        ███████░░░░░░░░░░░░░░░░░░   26.26 % 
-Other                    1 hr 2 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.78 % 
-Text                     41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.81 % 
-Astro                    28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.98 % 
+Markdown                 4 hrs 6 mins        ██████████░░░░░░░░░░░░░░░   38.10 % 
+Go                       3 hrs               ███████░░░░░░░░░░░░░░░░░░   27.91 % 
+Other                    59 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.19 % 
+Text                     36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.65 % 
+Astro                    28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.39 % 
 
 🔥 Editors: 
-Claude Code              11 hrs 31 mins      ████████████████████████░   96.96 % 
-Neovim                   19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.69 % 
-Chrome                   2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.34 % 
+Claude Code              10 hrs 28 mins      ████████████████████████░   97.31 % 
+Neovim                   17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.69 % 
 
 💻 Operating System: 
-Mac                      10 hrs 23 mins      ██████████████████████░░░   87.43 % 
-Linux                    1 hr 29 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.57 % 
+Mac                      9 hrs 16 mins       ██████████████████████░░░   86.13 % 
+Linux                    1 hr 29 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.87 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 11 hrs 36 mins (97.66%)
+⏱ AI Coding Time: 10 hrs 33 mins (98.08%)
 
-✍️ 16,510 lines written by AI, 3 lines written by hand (99.98% AI-written)
+✍️ 16,386 lines written by AI, 3 lines written by hand (99.98% AI-written)
 
-🔤 8,607,599 Input Tokens, 1,449,487 Output Tokens
+🔤 8,205,162 Input Tokens, 1,391,541 Output Tokens
 
-💵 $160.21 Estimated AI Cost This Week
+💵 $155.51 Estimated AI Cost This Week
 
-🧠 22 AI Sessions, 273 AI Prompts
+🧠 18 AI Sessions, 237 AI Prompts
 
-Opus                     18,260 lines        █████████████████████████   99.37 % 
+Opus                     18,120 lines        █████████████████████████   99.37 % 
 Sonnet                   115 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.63 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 99.98% of written lines came from AI
-📚 Verbose Prompter — average 2,058 characters per prompt
-🔁 Iterative Prompter — average 12 prompts per session
+📚 Verbose Prompter — average 1,959 characters per prompt
+🔁 Iterative Prompter — average 13 prompts per session
 🚀 High AI Trust — 0.02% of changed lines were hand-edited
 ```
 
@@ -107,5 +106,5 @@ JavaScript               1 repo              ███░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/FrontWorksDev/FrontWorksDev/main/assets/bar_graph.png)
 
 
- Last Updated on 03/12/2026 23:09:44 UTC
+ Last Updated on 04/12/2026 12:23:33 UTC
 <!--END_SECTION:waka-->
