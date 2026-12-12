@@ -19,9 +19,9 @@
 
 ## ⏱ Weekly Coding Stats
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-536%20hrs%2031%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-536%20hrs%2055%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-197%20hrs%2011%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-197%20hrs%2038%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
@@ -52,44 +52,44 @@ Sunday                   233 commits         ███████████�
 🕑︎ Time Zone: Asia/Tokyo
 
 💬 Programming Languages: 
-Markdown                 1 hr 54 mins        █████████░░░░░░░░░░░░░░░░   36.27 % 
-Other                    56 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.99 % 
-Go                       32 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.36 % 
-PHP                      25 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.00 % 
-JSON                     21 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.71 % 
+Markdown                 2 hrs 11 mins       ██████████░░░░░░░░░░░░░░░   38.70 % 
+Other                    58 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.37 % 
+Go                       32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.61 % 
+PHP                      25 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.42 % 
+JSON                     21 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.40 % 
 
 🔥 Editors: 
-Claude Code              4 hrs 44 mins       ███████████████████████░░   90.50 % 
-Chrome                   23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.39 % 
-Neovim                   6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.11 % 
+Claude Code              5 hrs 10 mins       ███████████████████████░░   91.73 % 
+Chrome                   23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.85 % 
+Neovim                   4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.41 % 
 
 💻 Operating System: 
-Mac                      2 hrs 47 mins       █████████████░░░░░░░░░░░░   53.24 % 
-Linux                    2 hrs 27 mins       ████████████░░░░░░░░░░░░░   46.76 % 
+Linux                    2 hrs 53 mins       █████████████░░░░░░░░░░░░   51.22 % 
+Mac                      2 hrs 45 mins       ████████████░░░░░░░░░░░░░   48.78 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 44 mins (90.5%)
+⏱ AI Coding Time: 5 hrs 10 mins (91.73%)
 
-✍️ 7,920 lines written by AI, 5 lines written by hand (99.94% AI-written)
+✍️ 8,680 lines written by AI, 5 lines written by hand (99.94% AI-written)
 
-🔤 3,739,771 Input Tokens, 951,136 Output Tokens
+🔤 3,774,807 Input Tokens, 982,934 Output Tokens
 
-💵 $73.63 Estimated AI Cost This Week
+💵 $75.16 Estimated AI Cost This Week
 
-🧠 15 AI Sessions, 167 AI Prompts
+🧠 14 AI Sessions, 175 AI Prompts
 
-Opus                     8,470 lines         █████████████████████████   100.00 % 
+Opus                     9,311 lines         █████████████████████████   100.00 % 
 Sonnet                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 99.94% of written lines came from AI
-📚 Verbose Prompter — average 2,088 characters per prompt
-🔁 Iterative Prompter — average 11 prompts per session
-🚀 High AI Trust — 0.06% of changed lines were hand-edited
+📚 Verbose Prompter — average 2,086 characters per prompt
+🔁 Iterative Prompter — average 12 prompts per session
+🚀 High AI Trust — 0.05% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -107,5 +107,5 @@ JavaScript               1 repo              ███░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/FrontWorksDev/FrontWorksDev/main/assets/bar_graph.png)
 
 
- Last Updated on 11/12/2026 13:06:50 UTC
+ Last Updated on 12/12/2026 13:14:41 UTC
 <!--END_SECTION:waka-->
