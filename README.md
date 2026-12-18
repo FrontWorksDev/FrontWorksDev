@@ -52,41 +52,41 @@ Sunday                   233 commits         ███████████�
 🕑︎ Time Zone: Asia/Tokyo
 
 💬 Programming Languages: 
-Other                    47 mins             ████████░░░░░░░░░░░░░░░░░   30.44 % 
-Markdown                 45 mins             ███████░░░░░░░░░░░░░░░░░░   28.93 % 
-TypeScript               13 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.70 % 
-JSON                     11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.67 % 
-YAML                     11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.28 % 
+Other                    47 mins             ████████░░░░░░░░░░░░░░░░░   32.37 % 
+Markdown                 41 mins             ███████░░░░░░░░░░░░░░░░░░   28.03 % 
+TypeScript               13 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.25 % 
+JSON                     11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.15 % 
+YAML                     11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.74 % 
 
 🔥 Editors: 
-Claude Code              2 hrs 32 mins       ████████████████████████░   97.75 % 
-Neovim                   3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.25 % 
+Claude Code              2 hrs 22 mins       ████████████████████████░   97.61 % 
+Neovim                   3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.39 % 
 
 💻 Operating System: 
-Linux                    2 hrs 1 min         ████████████████████░░░░░   78.24 % 
-Mac                      33 mins             █████░░░░░░░░░░░░░░░░░░░░   21.76 % 
+Linux                    2 hrs 1 min         █████████████████████░░░░   83.19 % 
+Mac                      24 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.81 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 2 hrs 33 mins (98.38%)
+⏱ AI Coding Time: 2 hrs 23 mins (98.28%)
 
-✍️ 1,780 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 1,657 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 806,336 Input Tokens, 242,931 Output Tokens
+🔤 716,531 Input Tokens, 226,363 Output Tokens
 
-💵 $15.15 Estimated AI Cost This Week
+💵 $14.07 Estimated AI Cost This Week
 
-🧠 9 AI Sessions, 92 AI Prompts
+🧠 8 AI Sessions, 88 AI Prompts
 
-Opus                     1,802 lines         ████████████████████████░   94.74 % 
-Sonnet                   100 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   05.26 % 
+Opus                     1,679 lines         ████████████████████████░   94.38 % 
+Sonnet                   100 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   05.62 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📄 Detailed Prompter — average 567 characters per prompt
-🔁 Iterative Prompter — average 10 prompts per session
+📄 Detailed Prompter — average 592 characters per prompt
+🔁 Iterative Prompter — average 11 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
@@ -105,5 +105,5 @@ JavaScript               1 repo              ███░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/FrontWorksDev/FrontWorksDev/main/assets/bar_graph.png)
 
 
- Last Updated on 17/12/2026 04:11:23 UTC
+ Last Updated on 18/12/2026 03:31:48 UTC
 <!--END_SECTION:waka-->
